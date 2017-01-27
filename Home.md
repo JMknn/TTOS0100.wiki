@@ -1,10 +1,10 @@
-TTOS0100 Kurssin harjoitustyö HT0
+TTOS0100 
 
-Tämä on harjoitustyön etusivu
+Tämä on kaikkee juttuu
 
 
 
-# XXXX-palvelun vaatimusmäärittely
+
 
 
 ![](https://openclipart.org/image/300px/svg_to_png/38449/58294main-The.Brain.in.Space-page-111-experiment-3d-2.png&disposition=attachment)
@@ -12,8 +12,8 @@ Tämä on harjoitustyön etusivu
 
 ### Tiedot
 
-* Nimimerkki
-* Versionumero X.Y.Z
+* K8964
+* Versionumero 1
 * [Linkki vaatimusmäärittelyyn](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-vaatimusmaarittely.md)
 
 
