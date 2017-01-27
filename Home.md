@@ -14,7 +14,7 @@ Tämä on kaikkee juttuu
 
 * K8964
 * Versionumero 1
-* [Linkki vaatimusmäärittelyyn](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-vaatimusmaarittely.md)
+* [Linkki vaatimusmäärittelyyn](https://github.com/JMknn/TTOS0100/wiki/Vaatimusm%C3%A4%C3%A4rittely)
 
 
 
