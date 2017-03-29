@@ -48,10 +48,10 @@ Opiskelija saa palautteen koulutusvastaavalta ja korjaa jos korjaa. Muutokset te
 
 
 ## Sidosryhmäkuva (Stakeholder map)
+![Sidosryhmakuva](http://imgur.com/vQrLKrZ)
 
 
-
-![](http://imgur.com/vQrLKrZ)
+![]
 
 ## Asiakaspolku (Customer Journey)
 
