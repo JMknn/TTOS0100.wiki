@@ -89,7 +89,28 @@ Hakkeri Harri
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
-!?!?!?!
+Palautus
+Tässä käyttötapauksessa opiskelija palautattaa työnsä arviota varten.
+
+### Käyttäjäroolit
+* Opiskelija
+* Arvioja 
+
+### Ehdot
+Opiskelija palauttaa työnsä ensimäistä arviointia varten. Arvioja näkee järjestelmästä työn, jolloin hän arvio sen.
+Arvioja antaa palautatte tarpehen mukaan.
+
+### Kuvaus
+1.Ohjaaja avaa lomakkeen
+2.Ohjaaja tyättää sen ja se lähtee eteenpäin
+3.Arvio tallentuu tietokantaan
+4.Arviotu saa tiedon arvionnista
+
+### Poikkeukset/ Ongelmat
+1.Ohjaaja ei saa lomakketta auki esim: yhteys ongelman takia tai väärän palautusmuodon takia.
+2 ja 3 .Ohjaajan arvionti ei tallennu tietokantaa.
+4. Opiskelija ei saa tietoa arvionnista
+
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
