@@ -71,10 +71,14 @@ Vertaisarvioja Veera
 Hakkeri Harri
 * -Harri haluaa estää uuden arvionti palvelu käyttöön oton, ja hän ei kaihda keinoja saavuttaakseen päämääränsä
 
+
 ## Asiakaspolku (Customer Journey)
 
 "KUVA KUN PÄÄSEN KOULUN KONEELLE"
 
+## Viestiyhteyskaavio
+
+"KUVA KUN PÄÄSEN KOULUN KONEELLE"
 
 ##  Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
@@ -191,19 +195,65 @@ LINKITÄ KUVAT KUNHAN KOULUSSA PÄÄSEN KÄSIKSI
 
 ### Testattavuus
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus | kategoria |
+|:-:|:-:|:-:|
+| T1 | Kirjautuminen | Testattavuus | 
+| T2 | Arviominen| Testattavuus | 
+| T3 | Ilmoitus | Testattavuus |
 
 
+## T1
 
-#
+### Kuvaus
 
+Testaataan pystyvätkä käyttäjät kirjautumaan.
 
+### Tarkoitus
+Varmistetaan että kaikki pystyvät kirjautumaan kunnolla, ja että eri arvoiset tunnukset (Esim Ope,Opiskelija tai vierailija tunnukset) eivät saa kirjaututessaan vääriä oikeuksia ja että heillä tulostuu näytölle oikeat tiedot.
+
+### Alkutilanne
+
+Testaajilla on enneltaan tunnukset ja järjestelmä on käynnissä.
+
+### Vaiheet
+1.Kirjoitat tunnukset
+2.Login
+3.Logout
+4.Toista tarpeellisen määrän käyttäen eri tunnuksia
+
+###Lopputilanne
+Kaikki toimii, testi meni läpi
+
+## T2
+
+### Kuvaus
+Testaataan lomakkeiden täyttöä.
+### Tarkoitus
+Lomakkeidein toiminnan varmistaminen
+### Alkutilanne
+Testaajalla on lomakkeen täyttötilanteessa valmiina testaamaan sen toimivuus.
+### Vaiheet
+1.Testaaja arvio opinnäytetyötä.
+2.Käyttäjä tallentaa arvionsa.
+3.Käyttäjä sulkee lomakkeen täytön.
+4.Käyttäjä avaa lomakkeen uudestaan, tarpeellisen määrän eriarvoisilla tunnuksilla
+
+###Lopputilanne
+Työtä on pystytty arviomaan useilla eri tunnuksilla, testi meni läpi.
+
+##T3
+### Kuvaus
+Testataan ilmoitus toiminto.
+### Tarkoitus
+Varmistetaan toimiiko käyttäjälle tarkoitettu ilmoitus saatavilla olevasta arvionnista tai arviotavasta.
+### Alkutilanne
+Luodaan upouusi työ arvioitavaksi.
+### Vaiheet
+1.Arviodaan työ
+2.Tarkistetaan onko ilmoitus toiminto tehnyt tehtävänsä ja ilmoittanut arvionnin kohteelle arvionnista.
+3.Toistetaan tarpellisen monta kertaa sekä niin että työ arviodaan , että työ latadaan arviotavaksi, ja seurataan ilmoitusten saapumista.
+###Lopputilanne
+Jos ilmoitukset tulevat opiskelijalle silloin kun työ on arviotu, tai ilmoitus tulee arviojalle silloin kun opiskelija palauttaan sen arviotavaksi, on testi mennyt läpi.
 ### Dokumentit, standardit ja lähteet
 
 *Lähteet*
