@@ -42,23 +42,39 @@ Opiskelija saa palautteen koulutusvastaavalta ja korjaa jos korjaa. Muutokset te
 
 
 ## Sidosryhmäkuva (Stakeholder map)
-![Sidosryhmakuva](http://imgur.com/vQrLKrZ)
+""KUVA TÄHÄN KUNHAN PÄÄSEN KOULUN KONEELLE""
 
 Profiilikuvaukset
+Opiskelija Matti
+-Harjoitustyön tehnyt opiskelija
+-Hänestä olisi kätevä olla joku työkalu jolla voisi hoitaa harjoitustyön arviottamisen.
 
+Ohjaaja 1 Opettavainen Ope
+-Jamkin alaisuudessa oleva ope.
+-Haluaisi helpostusta työhönsä, ehkä jonkinlaisen palvelun jossa hän voisi hoita arvionninsa
+
+Ohjaaja 2 Kouluttavainen Kolli
+-Jamkissa 8-vuotta työnskenelly lehtorin mielestä olisi aika päivittää tapaa jolla he tekevät työntää.
+-Pelaa harratukseksenaan jalkapalloa
+
+
+Valvoja Verneri Valvi
+-Tällä hetkelle on JAMKissa it-instituutissa opena.
+-Verneri pitää huolen opinnäytetöiden etenimesestä. Hän valvoo prosessia.
+-On vahvasti sitä mieltä että arvionti prosessia pitäisi päivittää.
+
+Vertaisarvioja Veera
+-Veera toimii Matin vertaisarviojana
+
+Hakkeri Harri
+-Harri haluaa estää uuden arvionti palvelu käyttöön oton, ja hän ei kaihda keinoja saavuttaakseen päämääränsä
 
 ## Asiakaspolku (Customer Journey)
 
-TÄHÄN JOKU EBINBANTER KUVA JEBAITED
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+"KUVA KUN PÄÄSEN KOULUN KONEELLE"
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
-Nemo  jebaited enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
