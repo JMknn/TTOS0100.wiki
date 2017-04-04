@@ -80,7 +80,7 @@ Hakkeri Harri
 
 
 | Id | Vaatimuksen kuvaus | 
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | REQ001 | Toimii muutenkin kun Jamkin sisäisessä verkossa |
 | REQ002 | Toimii useilla selaimilla |
 | REQ003 | Käytettävissä esim: jos on värisokea | 
@@ -92,7 +92,7 @@ Hakkeri Harri
 !?!?!?!
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 | Id | Vaatimuksen kuvaus |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | REQ001 | Muokkaus mahdollisuuden omille töilleen, Edit, Remove etc |
 | REQ002 | Keskiarvo nähtävillä |
 | REQ003 | Feedback kunnossa, palvelu ilmoitta kun lataus, arviointi, muokkaus onnistunut | 
@@ -105,7 +105,7 @@ Hakkeri Harri
 ### Suorituskyky? (Performance)
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | REQ001 | Ruuhkanhallinta |
 | REQ002 | Erinäiset selainlaajennukset eivät ole konfliktissa palvulun kanssa|| 
 | REQ003 | Nopea ja sulavat käyttäjä kokemus || 
@@ -113,7 +113,7 @@ Hakkeri Harri
 ### Luotettavuus?
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | REQ001 | HTTPS | 
 
 ### Tietoturva?
