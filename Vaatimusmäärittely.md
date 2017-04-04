@@ -38,11 +38,13 @@ Mäkinen Jaakko K8964
 
 Opiskelija Matti Mattirson rupeea työstään työtään. Opiskelija laittaa aikaansaannoksensa palveluun, jolloin koulutusvastaava tutkii mitä on saatu aikaan ja ilmoittellee opiskelijalle jos on jotain virheitä tai hämminkiä.
 Opiskelija saa palautteen koulutusvastaavalta ja korjaa jos korjaa. Muutokset tehtyään opiskelija uudelleen palauttaa tekosensa palveluun ja tällä kertaa ope näyttää peukkua. Kun koulutusvastaava1 on hyväksynyt työn, menee se toiselle koulutusvastaavalle. Tältäkin tulee hyväksityksi. Työ kulkee vastaavilla ja vertaisarviojilla. He täyttävät arvionti lomakkeen josta palvelu sitten laskee keskiarvon , jonka koulutusvastaava sitten vielä tarkistaa.
+
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
+""KUVA TÄHÄN KUNHAN PÄÄSEN KOULUN KONEELLE""
 
 ## Sidosryhmäkuva (Stakeholder map)
-""KUVA TÄHÄN KUNHAN PÄÄSEN KOULUN KONEELLE""
+
 
 Profiilikuvaukset
 Opiskelija Matti
