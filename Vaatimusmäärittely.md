@@ -149,7 +149,7 @@ Järjestelmä vastaanottaa arvionnit ja lisää ne tietokantaa
 | REQ001 | Muokkaus mahdollisuuden omille töilleen, Edit, Remove etc |
 | REQ002 | Keskiarvo nähtävillä |
 | REQ003 | Feedback kunnossa, palvelu ilmoitta kun lataus, arviointi, muokkaus onnistunut | 
-| REQ004 | Opiskelijalle sähköposti tai puhelinviesti ilmoitus kun työ arviotu | 
+| REQ004 | Opiskelijalle ja arviojalle sähköposti tai puhelinviesti ilmoitus saatavilla | 
 | REQ005 | Palvelussa voi käyttää jo olemassa olevia Jamk tunnuksia |
 | REQ006 | Ongelmatilanteissa infoa käyttäjälle, virheiloitus etc |
 | REQ007 | Linkkien luominen oltava mahdollisa |
@@ -176,20 +176,85 @@ Järjestelmä vastaanottaa arvionnit ja lisää ne tietokantaa
 | REQ001 | Mobiilivarmenne käytössä ensimäisellä kirjautumisella |
 | REQ002 | Pankkitunnus käytössä ensimäisella kirjautumisella |
 
+
 ## Palvelu MockUp-prototyyppi
 LINKITÄ KUVAT KUNHAN KOULUSSA PÄÄSEN KÄSIKSI
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
 | Ominaisuus | Prioriteetti |
 | :-: | :-: |
-| [Arvionti](linkki) | | |
-| [Tallennus](linkki) | | |
-| [Palautus](linkki) | 
+| Arvionti | | |
+| Tallennus | | |
+| Palautus | 
 
+## Arvionti
 
+###Kuvaus
+ * Arvionti tapahtuu lomakkeella
+ * Lomakkella saatavilla arvionti asteikko ja palaute tekstilaatikko.
+ * Arvionnin tarpeesta tulee Arviojalle ilmoitus
+TÄHÄN KUVA TAAS KOULUS
 
+###Ominaisuuden toiminnaliset vaatimukset
+|:-:|:-:|
+| REQ001 | Muokkaus mahdollisuuden omille töilleen, Edit, Remove etc |
+| REQ002 | Keskiarvo nähtävillä |
+| REQ004 | Opiskelijalle ja arviojalle sähköposti tai puhelinviesti ilmoitus saatavilla |
+| REQ008 | Palvelu säilyttää puoliksi täytetyt arviot, lomakkeet, jotta niitä voi jatkaa myöhemmin |
 
+###Ominaisuuden  ei-toiminnalliset vaatimukset 
+|:-:|:-:|
+| REQ002 | Toimii useilla selaimilla |
+| REQ003 | Käytettävissä esim: jos on värisokea |
+| REQ005 | Saatavilla useilla kielillä | 
 
+###Ominaisuuden testit
+|:-:|:-:|
+| T2 | Arviominen| Testattavuus | 
+| T3 | Ilmoitus | Testattavuus |
+
+##Tallennus
+
+###Kuvaus
+* Järjestelmä tallentaa kesken jääneet lomakkeet.
+KUVAA TÄHÄN IDI NAHYI JOTVA JUMATSI CYKABLIET
+###Ominaisuuden toiminnaliset vaatimukset
+|:-:|:-:|
+| REQ001 | Muokkaus mahdollisuuden omille töilleen, Edit, Remove etc |
+| REQ008 | Palvelu säilyttää puoliksi täytetyt arviot, lomakkeet, jotta niitä voi jatkaa myöhemmin |
+
+###Ominaisuuden  ei-toiminnalliset vaatimukset 
+|:-:|:-:| 
+| REQ001 | Toimii muutenkin kun Jamkin sisäisessä verkossa |
+| REQ002 | Toimii useilla selaimilla |
+| REQ003 | Käytettävissä esim: jos on värisokea | 
+###Ominaisuuden testit
+|:-:|:-:|
+| T2 | Arviominen| Testattavuus | 
+
+##Palautus
+
+###Kuvaus
+* Oppilas palauttaa työnsä palveluun
+* Tämä nopeuttaa arvionti prosessia
+###Ominaisuuden toiminnaliset vaatimukset
+|:-:|:-:|
+| REQ001 | Muokkaus mahdollisuuden omille töilleen, Edit, Remove etc |
+| REQ003 | Feedback kunnossa, palvelu ilmoitta kun lataus, arviointi, muokkaus onnistunut | 
+| REQ004 | Opiskelijalle ja arviojalle sähköposti tai puhelinviesti ilmoitus saatavilla | 
+| REQ005 | Palvelussa voi käyttää jo olemassa olevia Jamk tunnuksia |
+
+###Ominaisuuden  ei-toiminnalliset vaatimukset 
+|:-:|:-:| 
+| REQ001 | Toimii muutenkin kun Jamkin sisäisessä verkossa |
+| REQ002 | Toimii useilla selaimilla |
+| REQ003 | Käytettävissä esim: jos on värisokea | 
+| REQ005 | Saatavilla useilla kielillä | 
+
+###Ominaisuuden testit
+|:-:|:-:|
+| T1 | Kirjautuminen | Testattavuus | 
+| T3 | Ilmoitus | Testattavuus |
 
 # Testauksen vaatimukset (Testing requirements)
 
@@ -200,6 +265,8 @@ LINKITÄ KUVAT KUNHAN KOULUSSA PÄÄSEN KÄSIKSI
 | T1 | Kirjautuminen | Testattavuus | 
 | T2 | Arviominen| Testattavuus | 
 | T3 | Ilmoitus | Testattavuus |
+
+
 
 
 ## T1
