@@ -89,8 +89,8 @@ Hakkeri Harri
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
-Palautus
-Tässä käyttötapauksessa opiskelija palautattaa työnsä arviota varten.
+### Keissi 1
+Tässä käyttötapauksessa ohjaajaa arvio työn.
 
 ### Käyttäjäroolit
 * Opiskelija
@@ -110,6 +110,34 @@ Arvioja antaa palautatte tarpehen mukaan.
 1.Ohjaaja ei saa lomakketta auki esim: yhteys ongelman takia tai väärän palautusmuodon takia.
 2 ja 3 .Ohjaajan arvionti ei tallennu tietokantaa.
 4. Opiskelija ei saa tietoa arvionnista
+
+###Lopputulos
+Työ on arviotu ja opiskelija on siitä tietonen
+
+### Keissi 2
+Opiskelija palauttaa itsearvionninsa.
+
+### Käyttäjäroolit
+* Opiskelija
+* Arvioja 
+
+### Ehdot
+Opiskelija palautettua työ ohjaajallle viimeistä kertaa, suorittaa opiskelija itsearvionnin, joka otetaan mukaa lopulliseen arviontiin.
+
+### Kuvaus
+1.Opiskelija suorittaa itsearvionnin järjestelmässä
+2.Arvioja arvio järjestelmässä
+3.Järjestelmä lisää kummatkin arviot tietokantaa
+4.Lopullinen arvosana muodostetaan näiden avulla
+
+### Poikkeukset/ Ongelmat
+1.Opiskelija ei pysty suorittamaan itsearviontia
+2 ja 3.Opiskelijan itsearvionti ei tallennu tietokantaan.
+4.Puuttelisen tietokkannan takia arvosanaa ei tule.
+
+###Lopputulos
+Järjestelmä vastaanottaa arvionnit ja lisää ne tietokantaa
+
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 | Id | Vaatimuksen kuvaus |
