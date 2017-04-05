@@ -42,17 +42,17 @@ Opiskelija saa palautteen koulutusvastaavalta ja korjaa jos korjaa. Muutokset te
 
 
 ## Sidosryhmäkuva (Stakeholder map)
-![](http://student.labranet.jamk.fi/~K8964/OhjSuun/sidosryhmat.png)
+![](https://github.com/JMknn/TTOS0100/blob/master/Images/sidosryhmat.png?raw=true)
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 LINKIT -->
 
 ## Asiakaspolku (Customer Journey)
 
-![](http://student.labranet.jamk.fi/~K8964/OhjSuun/asiakaspolku.png)
+![](https://github.com/JMknn/TTOS0100/blob/master/Images/asiakaspolku.png?raw=true)
 
 ## Viestiyhteyskaavio
-![](http://student.labranet.jamk.fi/~K8964/OhjSuun/viestintakaavio.png)
+![](https://github.com/JMknn/TTOS0100/blob/master/Images/viestintakaavio.png?raw=true)
 
 ##  Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
