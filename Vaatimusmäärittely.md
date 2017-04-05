@@ -41,10 +41,9 @@ Opiskelija saa palautteen koulutusvastaavalta ja korjaa jos korjaa. Muutokset te
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-""KUVA TÄHÄN KUNHAN PÄÄSEN KOULUN KONEELLE""
 
 ## Sidosryhmäkuva (Stakeholder map)
-
+![](http://student.labranet.jamk.fi/~K8964/OhjSuun/sidosryhmat.png)
 
 Profiilikuvaukset
 Opiskelija Matti
@@ -74,11 +73,10 @@ Hakkeri Harri
 
 ## Asiakaspolku (Customer Journey)
 
-"KUVA KUN PÄÄSEN KOULUN KONEELLE"
+![](http://student.labranet.jamk.fi/~K8964/OhjSuun/asiakaspolku.png)
 
 ## Viestiyhteyskaavio
-
-"KUVA KUN PÄÄSEN KOULUN KONEELLE"
+![](http://student.labranet.jamk.fi/~K8964/OhjSuun/viestintakaavio.png)
 
 ##  Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
