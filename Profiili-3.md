@@ -5,4 +5,4 @@
 ### Ryhmä 
 Kolli kuuluu palvelun hyötykäyttäjiin, hän on innoissaan sen tuomasta muutoksesta
 ### Arvot
-Kolli on vegaani.
+Kolli on vegaani, häntä kiinnosta yleisurheilu
