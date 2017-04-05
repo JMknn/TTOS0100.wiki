@@ -28,3 +28,4 @@ Arvionnin tarpeesta tulee Arviojalle ilmoitus
 |:-:|:-:| 
 | [T2](https://github.com/JMknn/TTOS0100/wiki/Testaus-2) | Arviominen| Testattavuus | 
 | [T3](https://github.com/JMknn/TTOS0100/wiki/Testaus-3) | Ilmoitus | Testattavuus |
+| [T5](https://github.com/JMknn/TTOS0100/wiki/Testitapaus-5) | Ruuhkanhallinta | Testattavuus |
