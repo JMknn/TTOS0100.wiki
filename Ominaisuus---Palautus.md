@@ -1,9 +1,11 @@
 ##Palautus
 
 ###Kuvaus
-* Oppilas palauttaa työnsä palveluun
-* Tämä nopeuttaa arvionti prosessia
+Oppilas palauttaa työnsä palveluun.Tämä nopeuttaa arvionti prosessia
+
 ###Ominaisuuden toiminnaliset vaatimukset
+
+| Id | Vaatimuksen kuvaus | 
 |:-:|:-:|
 | REQ001 | Muokkaus mahdollisuuden omille töilleen, Edit, Remove etc |
 | REQ003 | Feedback kunnossa, palvelu ilmoitta kun lataus, arviointi, muokkaus onnistunut | 
@@ -11,6 +13,8 @@
 | REQ005 | Palvelussa voi käyttää jo olemassa olevia Jamk tunnuksia |
 
 ###Ominaisuuden  ei-toiminnalliset vaatimukset 
+
+| Id | Vaatimuksen kuvaus | 
 |:-:|:-:| 
 | REQ001 | Toimii muutenkin kun Jamkin sisäisessä verkossa |
 | REQ002 | Toimii useilla selaimilla |
@@ -18,6 +22,8 @@
 | REQ005 | Saatavilla useilla kielillä | 
 
 ###Ominaisuuden testit
+
+| Id | Vaatimuksen kuvaus | 
 |:-:|:-:|
 | T1 | Kirjautuminen | Testattavuus | 
 | T3 | Ilmoitus | Testattavuus |
