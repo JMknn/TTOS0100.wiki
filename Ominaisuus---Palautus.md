@@ -13,6 +13,8 @@ Oppilas palauttaa työnsä palveluun.Tämä nopeuttaa arvionti prosessia
 | REQ003 | Feedback kunnossa, palvelu ilmoitta kun lataus, arviointi, muokkaus onnistunut | 
 | REQ004 | Opiskelijalle ja arviojalle sähköposti tai puhelinviesti ilmoitus saatavilla | 
 | REQ005 | Palvelussa voi käyttää jo olemassa olevia Jamk tunnuksia |
+| REQ009 | Opiskelija pitää voida muutta vertaisarviojan tietoja |
+| REQ010 | Palvelu ei saa hyväksyä vääriä tiedosto muotoja |
 
 ### Ominaisuuden  ei-toiminnalliset vaatimukset 
 
