@@ -13,5 +13,5 @@ Luodaan upouusi työ arvioitavaksi.
 3.Toistetaan tarpellisen monta kertaa sekä niin että työ arviodaan , että työ latadaan arviotavaksi, ja seurataan 
 ilmoitusten saapumista.
 
-###Lopputilanne
+### Lopputilanne
 Jos ilmoitukset tulevat opiskelijalle silloin kun työ on arviotu, tai ilmoitus tulee arviojalle silloin kun opiskelija palauttaan sen arviotavaksi, on testi mennyt läpi.
