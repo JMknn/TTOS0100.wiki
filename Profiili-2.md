@@ -1,7 +1,8 @@
 
 ## Ohjaaja 1 Opettavainen Ope
-* -Jamkin alaisuudessa oleva ope.
-* -Haluaisi helpostusta työhönsä, ehkä jonkinlaisen palvelun jossa hän voisi hoita arvionninsa
+* 42 vuotia nainen Tampereelta
+* Jamkin alaisuudessa oleva ope.
+* Haluaisi helpostusta työhönsä, ehkä jonkinlaisen palvelun jossa hän voisi hoita arvionninsa
 
 ### Ryhmä 
 Veera kuuluu Jamkin uuden palvelun hyötykäyttäjiin.
