@@ -61,7 +61,7 @@ Opiskelija saa palautteen koulutusvastaavalta ja korjaa jos korjaa. Muutokset te
 
 ![](https://github.com/JMknn/TTOS0100/blob/master/Images/asiakaspolku.png?raw=true)
 
-## Viestiyhteyskaavio
+## Touchpoint
 ![](https://github.com/JMknn/TTOS0100/blob/master/Images/viestintakaavio.png?raw=true)
 
 ## Käyttötapaukset
