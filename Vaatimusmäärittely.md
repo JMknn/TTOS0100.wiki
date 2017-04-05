@@ -71,72 +71,6 @@ Opiskelija saa palautteen koulutusvastaavalta ja korjaa jos korjaa. Muutokset te
 
 [Käyttötapaus 2](https://github.com/JMknn/TTOS0100/wiki/K%C3%A4ytt%C3%B6tapaus-2-Itsearvionti)
 
-##  Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
-
-
-| Id | Vaatimuksen kuvaus | 
-|:-:|:-:|
-| REQ001 | Toimii muutenkin kun Jamkin sisäisessä verkossa |
-| REQ002 | Toimii useilla selaimilla |
-| REQ003 | Käytettävissä esim: jos on värisokea | 
-| REQ004 | Tarvittaessa monta eri kirjautumis vaihtoehtoa |
-| REQ005 | Saatavilla useilla kielillä | 
-
-
-## Yleiset käyttötapaukset (General Use Cases)
-### Keissi 1
-Tässä käyttötapauksessa ohjaajaa arvio työn.
-
-### Käyttäjäroolit
-* Opiskelija
-* Arvioja 
-
-### Kuvaus
-Opiskelija palauttaa työnsä ensimäistä arviointia varten. Arvioja näkee järjestelmästä työn, jolloin hän arvio sen.
-Arvioja antaa palautatte tarpehen mukaan.
-
-### Vaiheet
-1. Ohjaaja avaa lomakkeen
-
-1. Ohjaaja tyättää sen ja se lähtee eteenpäin
-
-1. Arvio tallentuu tietokantaan
-
-1. Arviotu saa tiedon arvionnista
-
-### Poikkeukset
-P1.Ohjaaja ei saa lomakketta auki esim: yhteys ongelman takia tai väärän palautusmuodon takia.
-P2.Ohjaajan arvionti ei tallennu tietokantaa.
-P3.Opiskelija ei saa tietoa arvionnista
-
-###Lopputulos
-Työ on arviotu ja opiskelija on siitä tietonen
-
-### Keissi 2
-Opiskelija palauttaa itsearvionninsa.
-
-### Käyttäjäroolit
-* Opiskelija
-* Arvioja 
-
-### Ehdot
-Opiskelija palautettua työ ohjaajallle viimeistä kertaa, suorittaa opiskelija itsearvionnin, joka otetaan mukaa lopulliseen arviontiin.
-
-### Kuvaus
-1.Opiskelija suorittaa itsearvionnin järjestelmässä
-2.Arvioja arvio järjestelmässä
-3.Järjestelmä lisää kummatkin arviot tietokantaa
-4.Lopullinen arvosana muodostetaan näiden avulla
-
-### Poikkeukset/ Ongelmat
-1.Opiskelija ei pysty suorittamaan itsearviontia
-2 ja 3.Opiskelijan itsearvionti ei tallennu tietokantaan.
-4.Puuttelisen tietokkannan takia arvosanaa ei tule.
-
-###Lopputulos
-Järjestelmä vastaanottaa arvionnit ja lisää ne tietokantaa
-
-
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
@@ -148,6 +82,17 @@ Järjestelmä vastaanottaa arvionnit ja lisää ne tietokantaa
 | REQ006 | Ongelmatilanteissa infoa käyttäjälle, virheiloitus etc |
 | REQ007 | Linkkien luominen oltava mahdollisa |
 | REQ008 | Palvelu säilyttää puoliksi täytetyt arviot, lomakkeet, jotta niitä voi jatkaa myöhemmin |
+
+##  Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
+
+| Id | Vaatimuksen kuvaus | 
+|:-:|:-:|
+| REQ001 | Toimii muutenkin kun Jamkin sisäisessä verkossa |
+| REQ002 | Toimii useilla selaimilla |
+| REQ003 | Käytettävissä esim: jos on värisokea | 
+| REQ004 | Tarvittaessa monta eri kirjautumis vaihtoehtoa |
+| REQ005 | Saatavilla useilla kielillä | 
+
 
 ### Suorituskyky? (Performance)
 
