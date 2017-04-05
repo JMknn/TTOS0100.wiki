@@ -137,10 +137,11 @@ Opiskelija saa palautteen koulutusvastaavalta ja korjaa jos korjaa. Muutokset te
 
 | Id | Vaatimuksen kuvaus | kategoria |
 |:-:|:-:|:-:|
-| [T1](https://github.com/JMknn/TTOS0100/wiki/Testaus-1) | Kirjautuminen | Testattavuus | 
-| [T2](https://github.com/JMknn/TTOS0100/wiki/Testaus-2) | Arviominen| Testattavuus | 
-| [T3](https://github.com/JMknn/TTOS0100/wiki/Testaus-3) | Ilmoitus | Testattavuus |
-
+| [T1](https://github.com/JMknn/TTOS0100/wiki/Testitapaus-1) | Kirjautuminen | Testattavuus | 
+| [T2](https://github.com/JMknn/TTOS0100/wiki/Testitapaus-2) | Arviominen| Testattavuus | 
+| [T3](https://github.com/JMknn/TTOS0100/wiki/Testitapaus-3) | Ilmoitus | Testattavuus |
+| [T4](https://github.com/JMknn/TTOS0100/wiki/Testitapaus-4) | Poisto | Testattavuus |
+| [T5](https://github.com/JMknn/TTOS0100/wiki/Testitapaus-5) | Ruuhkanhallinta | Testattavuus |
 
 ### Dokumentit, standardit ja lähteet
 
