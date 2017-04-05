@@ -15,7 +15,7 @@ Opiskelija palautettua työ ohjaajallle viimeistä kertaa, suorittaa opiskelija 
 4.Lopullinen arvosana muodostetaan näiden avulla
 
 ### Poikkeukset
-P1.Opiskelija ei pysty suorittamaan itsearviontia
+P1.Opiskelija ei pysty suorittamaan itsearviontia.
 P2.Opiskelijan itsearvionti ei tallennu tietokantaan.
 P3.Puuttelisen tietokkannan takia arvosanaa ei tule.
 
