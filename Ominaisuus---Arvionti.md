@@ -8,7 +8,6 @@ TÄHÄN KUVA TAAS KOULUS
 
 ### Ominaisuuden toiminnaliset vaatimukset
 |:-:|:-:|
-
 | REQ001 | Muokkaus mahdollisuuden omille töilleen, Edit, Remove etc |
 | REQ002 | Keskiarvo nähtävillä |
 | REQ004 | Opiskelijalle ja arviojalle sähköposti tai puhelinviesti ilmoitus saatavilla |
@@ -16,7 +15,6 @@ TÄHÄN KUVA TAAS KOULUS
 
 ### Ominaisuuden  ei-toiminnalliset vaatimukset 
 |:-:|:-:| 
-
 | REQ002 | Toimii useilla selaimilla |
 | REQ003 | Käytettävissä esim: jos on värisokea |
 | REQ005 | Saatavilla useilla kielillä | 
