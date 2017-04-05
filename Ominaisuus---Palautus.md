@@ -27,5 +27,5 @@ Oppilas palauttaa työnsä palveluun.Tämä nopeuttaa arvionti prosessia
 
 | Id | Vaatimuksen kuvaus | 
 |:-:|:-:|
-| T1 | Kirjautuminen | Testattavuus | 
-| T3 | Ilmoitus | Testattavuus |
+| [T1](https://github.com/JMknn/TTOS0100/wiki/Testaus-1) | Kirjautuminen | Testattavuus | 
+| [T3](https://github.com/JMknn/TTOS0100/wiki/Testaus-3) | Ilmoitus | Testattavuus |
