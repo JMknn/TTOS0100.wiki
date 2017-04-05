@@ -46,11 +46,17 @@ Opiskelija saa palautteen koulutusvastaavalta ja korjaa jos korjaa. Muutokset te
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 [Profiili 1](https://github.com/JMknn/TTOS0100/wiki/Profiili-1)
+
 [Profiili 2](https://github.com/JMknn/TTOS0100/wiki/Profiili-2)
+
 [Profiili 3](https://github.com/JMknn/TTOS0100/wiki/Profiili-3)
+
 [Profiili 4](https://github.com/JMknn/TTOS0100/wiki/Profiili-4)
+
 [Profiili 5](https://github.com/JMknn/TTOS0100/wiki/Profiili-5)
+
 [Profiili 6](https://github.com/JMknn/TTOS0100/wiki/Profiili-6)
+
 
 ## Asiakaspolku (Customer Journey)
 
