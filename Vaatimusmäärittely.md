@@ -136,12 +136,9 @@ Opiskelija saa palautteen koulutusvastaavalta ja korjaa jos korjaa. Muutokset te
 
 | Id | Vaatimuksen kuvaus | kategoria |
 |:-:|:-:|:-:|
-| T1 | Kirjautuminen | Testattavuus | 
-| T2 | Arviominen| Testattavuus | 
-| T3 | Ilmoitus | Testattavuus |
-
-
-
+| [T1](https://github.com/JMknn/TTOS0100/wiki/Testaus-1) | Kirjautuminen | Testattavuus | 
+| [T2](https://github.com/JMknn/TTOS0100/wiki/Testaus-2) | Arviominen| Testattavuus | 
+| [T3](https://github.com/JMknn/TTOS0100/wiki/Testaus-3) | Ilmoitus | Testattavuus |
 
 
 ### Dokumentit, standardit ja lähteet
