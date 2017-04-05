@@ -17,4 +17,7 @@ Testaajalla on lomakkeen täyttötilanteessa valmiina testaamaan sen toimivuus.
 4.Käyttäjä avaa lomakkeen uudestaan, tarpeellisen määrän eriarvoisilla tunnuksilla
 
 ### Lopputilanne
-Työtä on pystytty arviomaan useilla eri tunnuksilla, testi meni läpi.
+Työtä on pystytty arviomaan useilla eri tunnuksilla.
+
+### Testin "tuomio"/tulos (Pass/Fail Criteria):
+Testi mennyt läpi jos työtäpääsee arviomaan useilla eri tunnuksilla
