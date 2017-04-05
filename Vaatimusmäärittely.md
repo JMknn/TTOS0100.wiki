@@ -98,20 +98,23 @@ Tässä käyttötapauksessa ohjaajaa arvio työn.
 * Opiskelija
 * Arvioja 
 
-### Ehdot
+### Kuvaus
 Opiskelija palauttaa työnsä ensimäistä arviointia varten. Arvioja näkee järjestelmästä työn, jolloin hän arvio sen.
 Arvioja antaa palautatte tarpehen mukaan.
 
-### Kuvaus
-1.Ohjaaja avaa lomakkeen
-2.Ohjaaja tyättää sen ja se lähtee eteenpäin
-3.Arvio tallentuu tietokantaan
-4.Arviotu saa tiedon arvionnista
+### Vaiheet
+1. Ohjaaja avaa lomakkeen
 
-### Poikkeukset/ Ongelmat
-1.Ohjaaja ei saa lomakketta auki esim: yhteys ongelman takia tai väärän palautusmuodon takia.
-2 ja 3 .Ohjaajan arvionti ei tallennu tietokantaa.
-4. Opiskelija ei saa tietoa arvionnista
+1. Ohjaaja tyättää sen ja se lähtee eteenpäin
+
+1. Arvio tallentuu tietokantaan
+
+1. Arviotu saa tiedon arvionnista
+
+### Poikkeukset
+P1.Ohjaaja ei saa lomakketta auki esim: yhteys ongelman takia tai väärän palautusmuodon takia.
+P2.Ohjaajan arvionti ei tallennu tietokantaa.
+P3.Opiskelija ei saa tietoa arvionnista
 
 ###Lopputulos
 Työ on arviotu ja opiskelija on siitä tietonen
