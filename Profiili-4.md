@@ -1,4 +1,4 @@
-Valvoja Verneri Valvi
+## Valvoja Verneri Valvi
 * Vernu on 26 vuotias
 * Tällä hetkelle on JAMKissa it-instituutissa opena.
 * Verneri pitää huolen opinnäytetöiden etenimesestä. Hän valvoo prosessia.
