@@ -5,7 +5,7 @@ Opiskelija palauttaa itsearvionninsa.
 * Opiskelija
 * Arvioja 
 
-### kuvaus
+### Kuvaus
 Opiskelija palautettua työ ohjaajallle viimeistä kertaa, suorittaa opiskelija itsearvionnin, joka otetaan mukaa lopulliseen arviontiin.
 
 ### Vaiheet
