@@ -81,6 +81,8 @@ Opiskelija saa palautteen koulutusvastaavalta ja korjaa jos korjaa. Muutokset te
 | REQ006 | Ongelmatilanteissa infoa käyttäjälle, virheiloitus etc |
 | REQ007 | Linkkien luominen oltava mahdollisa |
 | REQ008 | Palvelu säilyttää puoliksi täytetyt arviot, lomakkeet, jotta niitä voi jatkaa myöhemmin |
+| REQ009 | Opiskelija pitää voida muutta vertaisarviojan tietoja |
+| REQ010 | Palvelu ei saa hyväksyä vääriä tiedosto muotoja |
 
 ##  Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
