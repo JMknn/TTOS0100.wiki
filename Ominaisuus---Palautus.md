@@ -1,9 +1,9 @@
-##Palautus
+## Palautus
 
-###Kuvaus
+### Kuvaus
 Oppilas palauttaa työnsä palveluun.Tämä nopeuttaa arvionti prosessia
 
-###Ominaisuuden toiminnaliset vaatimukset
+### Ominaisuuden toiminnaliset vaatimukset
 
 | Id | Vaatimuksen kuvaus | 
 |:-:|:-:|
@@ -12,7 +12,7 @@ Oppilas palauttaa työnsä palveluun.Tämä nopeuttaa arvionti prosessia
 | REQ004 | Opiskelijalle ja arviojalle sähköposti tai puhelinviesti ilmoitus saatavilla | 
 | REQ005 | Palvelussa voi käyttää jo olemassa olevia Jamk tunnuksia |
 
-###Ominaisuuden  ei-toiminnalliset vaatimukset 
+### Ominaisuuden  ei-toiminnalliset vaatimukset 
 
 | Id | Vaatimuksen kuvaus | 
 |:-:|:-:| 
@@ -21,11 +21,9 @@ Oppilas palauttaa työnsä palveluun.Tämä nopeuttaa arvionti prosessia
 | REQ003 | Käytettävissä esim: jos on värisokea | 
 | REQ005 | Saatavilla useilla kielillä | 
 
-###Ominaisuuden testit
+### Ominaisuuden testit
 
 | Id | Vaatimuksen kuvaus | 
 |:-:|:-:|
 | T1 | Kirjautuminen | Testattavuus | 
 | T3 | Ilmoitus | Testattavuus |
-
-# Testauksen vaatimukset (Testing requirements)
