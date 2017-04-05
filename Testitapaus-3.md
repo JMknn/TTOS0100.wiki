@@ -7,7 +7,11 @@ Varmistetaan toimiiko käyttäjälle tarkoitettu ilmoitus saatavilla olevasta ar
 Luodaan upouusi työ arvioitavaksi.
 ### Vaiheet
 1.Arviodaan työ
+
 2.Tarkistetaan onko ilmoitus toiminto tehnyt tehtävänsä ja ilmoittanut arvionnin kohteelle arvionnista.
-3.Toistetaan tarpellisen monta kertaa sekä niin että työ arviodaan , että työ latadaan arviotavaksi, ja seurataan ilmoitusten saapumista.
+
+3.Toistetaan tarpellisen monta kertaa sekä niin että työ arviodaan , että työ latadaan arviotavaksi, ja seurataan 
+ilmoitusten saapumista.
+
 ###Lopputilanne
 Jos ilmoitukset tulevat opiskelijalle silloin kun työ on arviotu, tai ilmoitus tulee arviojalle silloin kun opiskelija palauttaan sen arviotavaksi, on testi mennyt läpi.
