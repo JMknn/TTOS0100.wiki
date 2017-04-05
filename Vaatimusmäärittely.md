@@ -123,9 +123,9 @@ Opiskelija saa palautteen koulutusvastaavalta ja korjaa jos korjaa. Muutokset te
 
 | Ominaisuus | Prioriteetti |
 | :-: | :-: |
-| Arvionti | 
-| Tallennus | 
-| Palautus | 
+| [Arvionti](https://github.com/JMknn/TTOS0100/wiki/Ominaisuus---Arvionti) |Tärkeä|
+| [Palautus](https://github.com/JMknn/TTOS0100/wiki/Ominaisuus---Palautus) |Keskitärkeä|
+| [Tallennus](https://github.com/JMknn/TTOS0100/wiki/Ominaisuus---Tallennus) |Tärkeä| 
 
 
 
