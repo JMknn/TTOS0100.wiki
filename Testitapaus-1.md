@@ -17,5 +17,5 @@ Testaajilla on enneltaan tunnukset ja järjestelmä on käynnissä.
 3.Logout
 4.Toista tarpeellisen määrän käyttäen eri tunnuksia
 
-###Lopputilanne
-Kaikki toimii, testi meni läpi
+### Lopputilanne
+Jos käyttäjä pystyy kirjautumaan palveluun niinkuin kuuluukin, on testi mennyt läpi
