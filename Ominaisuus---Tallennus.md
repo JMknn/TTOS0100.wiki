@@ -2,9 +2,11 @@
 
 ### Kuvaus
 
-* Järjestelmä tallentaa kesken jääneet lomakkeet.
-KUVAA TÄHÄN IDI NAHYI JOTVA JUMATSI CYKABLIET
-###Ominaisuuden toiminnaliset vaatimukset
+Järjestelmä tallentaa kesken jääneet lomakkeet.
+
+![kuva1](https://github.com/JMknn/TTOS0100/blob/master/Images/Copy%20of%20Page%203.png?raw=true)
+
+### Ominaisuuden toiminnaliset vaatimukset
 | Id | Vaatimuksen kuvaus | 
 |:-:|:-:|
 | REQ001 | Muokkaus mahdollisuuden omille töilleen, Edit, Remove etc |
