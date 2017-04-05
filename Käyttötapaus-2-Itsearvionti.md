@@ -1,4 +1,4 @@
-## Keissi 2
+## Käyttötapaus 2
 Opiskelija palauttaa itsearvionninsa.
 
 ### Käyttäjäroolit
