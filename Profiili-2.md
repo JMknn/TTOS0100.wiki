@@ -6,5 +6,5 @@
 ### Ryhmä 
 Veera kuuluu Jamkin uuden palvelun hyötykäyttäjiin.
 ### Arvot
-Veera on kristillisdemokraatti
+Veera on kristillisdemokraatti, häntä kiinnostaa maalaus
 
