@@ -3,7 +3,7 @@
 ### Kuvaus
 Oppilas palauttaa työnsä palveluun.Tämä nopeuttaa arvionti prosessia
 
-[Palautas](https://github.com/JMknn/TTOS0100/blob/master/Images/Page%201.png?raw=true)
+![asd](https://github.com/JMknn/TTOS0100/blob/master/Images/Page%201.png?raw=true)
 
 ### Ominaisuuden toiminnaliset vaatimukset
 
