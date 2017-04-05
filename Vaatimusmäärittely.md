@@ -117,7 +117,8 @@ Opiskelija saa palautteen koulutusvastaavalta ja korjaa jos korjaa. Muutokset te
 
 
 ## Palvelu MockUp-prototyyppi
-LINKITÄ KUVAT KUNHAN KOULUSSA PÄÄSEN KÄSIKSI
+[Mockup](https://github.com/JMknn/TTOS0100/wiki/Mockup)
+
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
 | Ominaisuus | Prioriteetti |
