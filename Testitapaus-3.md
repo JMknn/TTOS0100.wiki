@@ -14,4 +14,8 @@ Luodaan upouusi työ arvioitavaksi.
 ilmoitusten saapumista.
 
 ### Lopputilanne
+Ilmoitukset tulevat käyttäjille
+
+### Testin "tuomio"/tulos (Pass/Fail Criteria):
+
 Jos ilmoitukset tulevat opiskelijalle silloin kun työ on arviotu, tai ilmoitus tulee arviojalle silloin kun opiskelija palauttaan sen arviotavaksi, on testi mennyt läpi.
