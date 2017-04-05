@@ -7,4 +7,4 @@
 ### Ryhmä 
 Herra Valvilla on aikomuksena käyttää uutta palvelua työssään
 ### Arvot
-Verneri ei tykkää nuorisokulttuurista
+Verneri ei tykkää nuorisokulttuurista, mutta on valmis muutokseen työssään
