@@ -1,5 +1,5 @@
-# Yleiset käyttötapaukset (General Use Cases)
-### Keissi 1
+
+## Käyttötapaus 1
 Tässä käyttötapauksessa ohjaajaa arvio työn.
 
 ### Käyttäjäroolit
