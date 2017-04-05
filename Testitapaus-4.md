@@ -10,4 +10,6 @@ Opinnäyte työn on ladatta palveluun ja käyttjällä on oikeudet sen muokkamis
 2.Käyttäjä koettaa poistaa lataamansa työn.
 3.Tätä toistetaan useita kertoja eri käyttäjillä.
 ### Lopputilanne
+Työ pystytään poistamaan
+### Testin "tuomio"/tulos (Pass/Fail Criteria):
 Jos työn poisto onnistuu, on testi mennyt läpi
