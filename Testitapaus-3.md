@@ -5,7 +5,7 @@ Testataan ilmoitus toiminto.
 Varmistetaan toimiiko käyttäjälle tarkoitettu ilmoitus saatavilla olevasta arvionnista tai arviotavasta.
 ### Alkutilanne
 Luodaan upouusi työ arvioitavaksi.
-### Vaiheet
+### Testiaskeleet
 1.Arviodaan työ
 
 2.Tarkistetaan onko ilmoitus toiminto tehnyt tehtävänsä ja ilmoittanut arvionnin kohteelle arvionnista.
