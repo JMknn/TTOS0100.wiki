@@ -24,5 +24,6 @@ P2.Opiskelijan itsearvionti ei tallennu tietokantaan.
 
 P3.Puuttelisen tietokkannan takia arvosanaa ei tule.
 
-###Lopputulos
+### Lopputulos
+
 Järjestelmä vastaanottaa arvionnit ja lisää ne tietokantaa.
