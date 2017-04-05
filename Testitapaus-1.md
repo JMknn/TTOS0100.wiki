@@ -11,10 +11,14 @@ Varmistetaan että kaikki pystyvät kirjautumaan kunnolla, ja että eri arvoiset
 
 Testaajilla on enneltaan tunnukset ja järjestelmä on käynnissä.
 
-### Vaiheet
+### Testiaskeleet
+
 1.Kirjoitat tunnukset
+
 2.Login
+
 3.Logout
+
 4.Toista tarpeellisen määrän käyttäen eri tunnuksia
 
 ### Lopputilanne
