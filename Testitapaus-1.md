@@ -22,4 +22,9 @@ Testaajilla on enneltaan tunnukset ja järjestelmä on käynnissä.
 4.Toista tarpeellisen määrän käyttäen eri tunnuksia
 
 ### Lopputilanne
+
+Kirjautuminen onnitui.
+
+### Testin "tuomio"/tulos (Pass/Fail Criteria):
+
 Jos käyttäjä pystyy kirjautumaan palveluun niinkuin kuuluukin, on testi mennyt läpi
