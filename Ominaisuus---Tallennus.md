@@ -21,4 +21,4 @@ Järjestelmä tallentaa kesken jääneet lomakkeet.
 ### Ominaisuuden testit
 | Id | Vaatimuksen kuvaus | 
 |:-:|:-:|
-| T2 | Arviominen| Testattavuus | 
+| [T2](https://github.com/JMknn/TTOS0100/wiki/Testaus-2) | Arviominen| Testattavuus | 
