@@ -65,6 +65,12 @@ Opiskelija saa palautteen koulutusvastaavalta ja korjaa jos korjaa. Muutokset te
 ## Viestiyhteyskaavio
 ![](https://github.com/JMknn/TTOS0100/blob/master/Images/viestintakaavio.png?raw=true)
 
+##Käyttötapaukset
+
+[Käyttötapaus 1](https://github.com/JMknn/TTOS0100/wiki/K%C3%A4ytt%C3%B6tapaus-1-Arvionti)
+
+[Käyttötapaus 2](https://github.com/JMknn/TTOS0100/wiki/K%C3%A4ytt%C3%B6tapaus-2-Itsearvionti)
+
 ##  Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
 
