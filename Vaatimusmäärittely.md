@@ -147,10 +147,7 @@ Opiskelija saa palautteen koulutusvastaavalta ja korjaa jos korjaa. Muutokset te
 
 | ID | Lähde | Kuvaus | Linkki | 
 |:-:|:-:|:-:|:-:| 
-| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-- | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
+| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely|
+
 
 
