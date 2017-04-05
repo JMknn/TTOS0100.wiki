@@ -1,4 +1,4 @@
-##T3
+## T3
 ### Kuvaus
 Testataan ilmoitus toiminto.
 ### Tarkoitus
