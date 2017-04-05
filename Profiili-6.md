@@ -7,5 +7,5 @@
 Harri on Jamkin uuden palvelu väärinkäyttäjä
 
 ### Arvot
-Harri on anarkisti
+Harri on anarkisti, hänen mielenkiinnon kohteensa muuttuvat viikoittain
 
