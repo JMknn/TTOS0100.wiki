@@ -18,3 +18,11 @@ Arvioja antaa palautatte tarpehen mukaan.
 3.Arvio tallentuu tietokantaan
 
 4.Arviotu saa tiedon arvionnista
+
+### Poikkeukset
+P1.Ohjaaja ei saa lomakketta auki esim: yhteys ongelman takia tai väärän palautusmuodon takia.
+P2.Ohjaajan arvionti ei tallennu tietokantaa.
+P3.Opiskelija ei saa tietoa arvionnista
+
+### Lopputulos
+Työ on arviotu ja opiskelija on siitä tietonen
